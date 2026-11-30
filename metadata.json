@@ -1,0 +1,6 @@
+{
+  "name": "مدار كلاود — استضافة بوتات متطورة",
+  "description": "منصة سحابية متطورة لاستضافة وإدارة بوتات ديسكورد وتيليجرام وواتساب ووكلاء الذكاء الاصطناعي بأداء فائق وعقد حوسبة عالمية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
